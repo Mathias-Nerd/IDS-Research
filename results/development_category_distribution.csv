@@ -1,0 +1,14 @@
+Attack_Category,Total_Sampled,Training,Development_Validation
+benign,120000,96000,24000
+ddos attack-hoic,10000,8000,2000
+dos attacks-hulk,10000,8000,2000
+dos attacks-goldeneye,10000,8000,2000
+ddos attacks-loic-http,10000,8000,2000
+dos attacks-slowloris,10000,8000,2000
+ftp-bruteforce,10000,8000,2000
+ssh-bruteforce,10000,8000,2000
+dos attacks-slowhttptest,10000,8000,2000
+ddos attack-loic-udp,1730,1384,346
+brute force -web,611,489,122
+brute force -xss,230,184,46
+sql injection,87,69,18

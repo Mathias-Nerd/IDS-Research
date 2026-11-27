@@ -1,0 +1,49 @@
+Model,Attack_Category,Support,Detected,Missed,Recall
+Random Forest,brute force -web,122,106,16,0.8688524590163934
+Random Forest,brute force -xss,46,38,8,0.8260869565217391
+Random Forest,ddos attack-hoic,2000,2000,0,1.0
+Random Forest,ddos attack-loic-udp,346,346,0,1.0
+Random Forest,ddos attacks-loic-http,2000,1999,1,0.9995
+Random Forest,dos attacks-goldeneye,2000,2000,0,1.0
+Random Forest,dos attacks-hulk,2000,2000,0,1.0
+Random Forest,dos attacks-slowhttptest,2000,2000,0,1.0
+Random Forest,dos attacks-slowloris,2000,1999,1,0.9995
+Random Forest,ftp-bruteforce,2000,2000,0,1.0
+Random Forest,sql injection,18,18,0,1.0
+Random Forest,ssh-bruteforce,2000,2000,0,1.0
+Linear SVM,brute force -web,122,53,69,0.4344262295081967
+Linear SVM,brute force -xss,46,1,45,0.021739130434782608
+Linear SVM,ddos attack-hoic,2000,1999,1,0.9995
+Linear SVM,ddos attack-loic-udp,346,343,3,0.9913294797687862
+Linear SVM,ddos attacks-loic-http,2000,1882,118,0.941
+Linear SVM,dos attacks-goldeneye,2000,2000,0,1.0
+Linear SVM,dos attacks-hulk,2000,2000,0,1.0
+Linear SVM,dos attacks-slowhttptest,2000,2000,0,1.0
+Linear SVM,dos attacks-slowloris,2000,1992,8,0.996
+Linear SVM,ftp-bruteforce,2000,2000,0,1.0
+Linear SVM,sql injection,18,5,13,0.2777777777777778
+Linear SVM,ssh-bruteforce,2000,2000,0,1.0
+Neural Network,brute force -web,122,95,27,0.7786885245901639
+Neural Network,brute force -xss,46,29,17,0.6304347826086957
+Neural Network,ddos attack-hoic,2000,2000,0,1.0
+Neural Network,ddos attack-loic-udp,346,346,0,1.0
+Neural Network,ddos attacks-loic-http,2000,1999,1,0.9995
+Neural Network,dos attacks-goldeneye,2000,1999,1,0.9995
+Neural Network,dos attacks-hulk,2000,2000,0,1.0
+Neural Network,dos attacks-slowhttptest,2000,2000,0,1.0
+Neural Network,dos attacks-slowloris,2000,2000,0,1.0
+Neural Network,ftp-bruteforce,2000,2000,0,1.0
+Neural Network,sql injection,18,13,5,0.7222222222222222
+Neural Network,ssh-bruteforce,2000,2000,0,1.0
+Gradient Boosting,brute force -web,122,115,7,0.9426229508196722
+Gradient Boosting,brute force -xss,46,39,7,0.8478260869565217
+Gradient Boosting,ddos attack-hoic,2000,2000,0,1.0
+Gradient Boosting,ddos attack-loic-udp,346,346,0,1.0
+Gradient Boosting,ddos attacks-loic-http,2000,1999,1,0.9995
+Gradient Boosting,dos attacks-goldeneye,2000,2000,0,1.0
+Gradient Boosting,dos attacks-hulk,2000,2000,0,1.0
+Gradient Boosting,dos attacks-slowhttptest,2000,2000,0,1.0
+Gradient Boosting,dos attacks-slowloris,2000,2000,0,1.0
+Gradient Boosting,ftp-bruteforce,2000,2000,0,1.0
+Gradient Boosting,sql injection,18,18,0,1.0
+Gradient Boosting,ssh-bruteforce,2000,2000,0,1.0

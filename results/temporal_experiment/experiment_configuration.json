@@ -1,0 +1,112 @@
+{
+    "project": "Intrusion Detection System Using Machine Learning",
+    "dataset": "CSE-CIC-IDS2018",
+    "experiment": {
+        "name": "Known-category temporal evaluation",
+        "training_dates": [
+            "2018-02-14",
+            "2018-02-15",
+            "2018-02-16",
+            "2018-02-20",
+            "2018-02-21",
+            "2018-02-22"
+        ],
+        "validation_dates": [
+            "2018-02-23"
+        ],
+        "training_records": 13191622,
+        "validation_records": 1048575
+    },
+    "preprocessing": {
+        "original_features": 78,
+        "selected_features": 54,
+        "removed_features": 24,
+        "imputation": "Median",
+        "feature_selection": "Correlation-based",
+        "correlation_threshold": 0.95,
+        "scaling": "StandardScaler",
+        "fit_data": "Temporal training sample only"
+    },
+    "sampling": {
+        "method": "Category-stratified reservoir sampling",
+        "benign_limit": 120000,
+        "attack_category_limit": 10000,
+        "random_seed": 42,
+        "actual_sample_size": 202092
+    },
+    "models": {
+        "Random Forest": {
+            "n_estimators": 100,
+            "max_depth": 20,
+            "min_samples_leaf": 2,
+            "class_weight": "balanced",
+            "random_state": 42,
+            "n_jobs": 2
+        },
+        "Linear SVM": {
+            "C": 1.0,
+            "max_iter": 10000,
+            "class_weight": "balanced",
+            "random_state": 42,
+            "dual": "auto"
+        },
+        "Neural Network": {
+            "hidden_layer_sizes": [
+                64,
+                32
+            ],
+            "activation": "relu",
+            "solver": "adam",
+            "batch_size": 512,
+            "learning_rate_init": 0.001,
+            "max_iter": 50,
+            "early_stopping": true,
+            "random_state": 42
+        },
+        "Gradient Boosting": {
+            "max_iter": 100,
+            "max_leaf_nodes": 31,
+            "learning_rate": 0.1,
+            "early_stopping": true,
+            "random_state": 42
+        }
+    },
+    "evaluation": {
+        "metrics": [
+            "Accuracy",
+            "Precision",
+            "Recall",
+            "F1",
+            "Specificity",
+            "Balanced Accuracy",
+            "MCC",
+            "ROC-AUC",
+            "Average Precision"
+        ],
+        "class_prediction_method": "Estimator default predict(X); no manually imposed threshold",
+        "continuous_score_method": "predict_proba(X)[:, 1] when available; otherwise decision_function(X)",
+        "threshold_tuning": "None",
+        "chunk_size": 50000,
+        "per_category_evaluation": "Each attack category evaluated against benign traffic from the same validation capture day",
+        "precision_recall_metric": "Average Precision calculated using sklearn average_precision_score",
+        "precision_recall_output_column": "PR_AUC (column name used in the existing CSV reports)"
+    },
+    "software": {
+        "python": "3.12.3",
+        "platform": "Linux-6.17.0-14-generic-x86_64-with-glibc2.39",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scikit_learn": "1.9.1"
+    },
+    "hardware": {
+        "processor": "Intel Core i5-6300U @ 2.40 GHz",
+        "physical_cores": 2,
+        "logical_cpus": 4,
+        "installed_ram_gib": 7.6,
+        "available_ram_at_inventory_gib": 3.2,
+        "swap_gib": 4.0,
+        "storage_total_gib": 116,
+        "storage_available_gib_at_inventory_gib": 8.4,
+        "storage_usage_percent_at_inventory": 93
+    }
+}

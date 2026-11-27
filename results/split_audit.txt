@@ -1,0 +1,21 @@
+
+test.csv
+----------------------------------------
+Total records: 1,379,675
+Class 0: 1,000,421
+Class 1: 379,254
+Status: Both binary classes present
+
+train.csv
+----------------------------------------
+Total records: 14,240,197
+Class 0: 11,940,087
+Class 1: 2,300,110
+Status: Both binary classes present
+
+validation.csv
+----------------------------------------
+Total records: 613,071
+Class 0: 544,200
+Class 1: 68,871
+Status: Both binary classes present

@@ -1,0 +1,25 @@
+Period,Capture_Date,File,Original_Label,Normalised_Label,Records
+Training,16-02-2018,Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-Hulk,dos attacks-hulk,461912
+Training,16-02-2018,Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,Benign,benign,446772
+Training,16-02-2018,Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-SlowHTTPTest,dos attacks-slowhttptest,139890
+Training,23-02-2018,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Benign,benign,1048009
+Training,23-02-2018,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -Web,brute force -web,362
+Training,23-02-2018,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -XSS,brute force -xss,151
+Training,23-02-2018,Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,SQL Injection,sql injection,53
+Training,20-02-2018,Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,DDoS attacks-LOIC-HTTP,ddos attacks-loic-http,576191
+Training,20-02-2018,Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,Benign,benign,7372557
+Training,15-02-2018,Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,Benign,benign,996077
+Training,15-02-2018,Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-GoldenEye,dos attacks-goldeneye,41508
+Training,15-02-2018,Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,DoS attacks-Slowloris,dos attacks-slowloris,10990
+Training,22-02-2018,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Benign,benign,1048213
+Training,22-02-2018,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -Web,brute force -web,249
+Training,22-02-2018,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,Brute Force -XSS,brute force -xss,79
+Training,22-02-2018,Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,SQL Injection,sql injection,34
+Training,14-02-2018,Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,FTP-BruteForce,ftp-bruteforce,193360
+Training,14-02-2018,Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,SSH-Bruteforce,ssh-bruteforce,187589
+Training,14-02-2018,Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,Benign,benign,667626
+Training,21-02-2018,Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,DDOS attack-HOIC,ddos attack-hoic,686012
+Training,21-02-2018,Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,Benign,benign,360833
+Training,21-02-2018,Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,DDOS attack-LOIC-UDP,ddos attack-loic-udp,1730
+Validation,28-02-2018,Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Benign,benign,544200
+Validation,28-02-2018,Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,Infilteration,infilteration,68871

@@ -1,0 +1,79 @@
+Feature,Selected
+Dst Port,True
+Protocol,True
+Flow Duration,True
+Tot Fwd Pkts,True
+Tot Bwd Pkts,True
+TotLen Fwd Pkts,False
+TotLen Bwd Pkts,False
+Fwd Pkt Len Max,True
+Fwd Pkt Len Min,True
+Fwd Pkt Len Mean,True
+Fwd Pkt Len Std,False
+Bwd Pkt Len Max,True
+Bwd Pkt Len Min,True
+Bwd Pkt Len Mean,True
+Bwd Pkt Len Std,False
+Flow Byts/s,True
+Flow Pkts/s,True
+Flow IAT Mean,True
+Flow IAT Std,True
+Flow IAT Max,True
+Flow IAT Min,True
+Fwd IAT Tot,False
+Fwd IAT Mean,True
+Fwd IAT Std,True
+Fwd IAT Max,False
+Fwd IAT Min,False
+Bwd IAT Tot,True
+Bwd IAT Mean,True
+Bwd IAT Std,True
+Bwd IAT Max,True
+Bwd IAT Min,False
+Fwd PSH Flags,True
+Bwd PSH Flags,True
+Fwd URG Flags,True
+Bwd URG Flags,True
+Fwd Header Len,False
+Bwd Header Len,False
+Fwd Pkts/s,True
+Bwd Pkts/s,True
+Pkt Len Min,True
+Pkt Len Max,False
+Pkt Len Mean,True
+Pkt Len Std,True
+Pkt Len Var,True
+FIN Flag Cnt,True
+SYN Flag Cnt,False
+RST Flag Cnt,True
+PSH Flag Cnt,True
+ACK Flag Cnt,True
+URG Flag Cnt,True
+CWE Flag Count,True
+ECE Flag Cnt,False
+Down/Up Ratio,True
+Pkt Size Avg,False
+Fwd Seg Size Avg,False
+Bwd Seg Size Avg,False
+Fwd Byts/b Avg,True
+Fwd Pkts/b Avg,True
+Fwd Blk Rate Avg,True
+Bwd Byts/b Avg,True
+Bwd Pkts/b Avg,True
+Bwd Blk Rate Avg,True
+Subflow Fwd Pkts,False
+Subflow Fwd Byts,False
+Subflow Bwd Pkts,False
+Subflow Bwd Byts,False
+Init Fwd Win Byts,True
+Init Bwd Win Byts,True
+Fwd Act Data Pkts,False
+Fwd Seg Size Min,True
+Active Mean,True
+Active Std,True
+Active Max,False
+Active Min,True
+Idle Mean,True
+Idle Std,True
+Idle Max,False
+Idle Min,False

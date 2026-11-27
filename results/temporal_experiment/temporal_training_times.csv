@@ -1,0 +1,5 @@
+Model,Training_Time_Seconds,Training_Records,Features,Model_File
+Random Forest,17.22,202092,54,models/temporal_experiment/random_forest.pkl
+Linear SVM,203.8749,202092,54,models/temporal_experiment/linear_svm.pkl
+Neural Network,10.0149,202092,54,models/temporal_experiment/neural_network.pkl
+Gradient Boosting,5.8422,202092,54,models/temporal_experiment/gradient_boosting.pkl

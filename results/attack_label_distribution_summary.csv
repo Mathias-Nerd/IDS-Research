@@ -1,0 +1,16 @@
+Period,Normalised_Label,Records
+Training,benign,11940087
+Training,brute force -web,611
+Training,brute force -xss,230
+Training,ddos attack-hoic,686012
+Training,ddos attack-loic-udp,1730
+Training,ddos attacks-loic-http,576191
+Training,dos attacks-goldeneye,41508
+Training,dos attacks-hulk,461912
+Training,dos attacks-slowhttptest,139890
+Training,dos attacks-slowloris,10990
+Training,ftp-bruteforce,193360
+Training,sql injection,87
+Training,ssh-bruteforce,187589
+Validation,benign,544200
+Validation,infilteration,68871

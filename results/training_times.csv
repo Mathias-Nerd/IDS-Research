@@ -1,0 +1,5 @@
+Model,Training_Time_Seconds
+Random Forest,27.6
+Linear SVM,516.38
+Neural Network,8.37
+Gradient Boosting,7.63

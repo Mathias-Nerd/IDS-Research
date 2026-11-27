@@ -1,0 +1,5 @@
+Model,TN,FP,FN,TP
+Random Forest,1047809,200,249,317
+Linear SVM,1039832,8177,499,67
+Neural Network,1047055,954,340,226
+Gradient Boosting,1047992,17,565,1

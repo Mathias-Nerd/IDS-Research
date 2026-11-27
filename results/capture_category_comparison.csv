@@ -1,0 +1,15 @@
+Attack_Category,Training_Records,Validation_Records,Test_Records,Present_In_Training,Present_In_Validation,Present_In_Test,Unseen_In_Training_Test_Category
+bot,0,0,286191,False,False,True,True
+brute force -web,611,0,0,True,False,False,False
+brute force -xss,230,0,0,True,False,False,False
+ddos attack-hoic,686012,0,0,True,False,False,False
+ddos attack-loic-udp,1730,0,0,True,False,False,False
+ddos attacks-loic-http,576191,0,0,True,False,False,False
+dos attacks-goldeneye,41508,0,0,True,False,False,False
+dos attacks-hulk,461912,0,0,True,False,False,False
+dos attacks-slowhttptest,139890,0,0,True,False,False,False
+dos attacks-slowloris,10990,0,0,True,False,False,False
+ftp-bruteforce,193360,0,0,True,False,False,False
+infilteration,0,68871,93063,False,True,True,True
+sql injection,87,0,0,True,False,False,False
+ssh-bruteforce,187589,0,0,True,False,False,False
